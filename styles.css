@@ -706,3 +706,141 @@ a:focus-visible,
         justify-self: center;
     }
 }
+
+
+/* ==========================================
+   TIPOGRAFÍA Y JERARQUÍA VISUAL
+   Proyecto SPA_ZAMA
+   ========================================== */
+
+/* Texto general */
+body {
+    font-family: var(--font-text);
+    font-size: 16px;
+    line-height: 1.7;
+    font-weight: 400;
+}
+
+/* Título principal */
+.hero__title {
+    font-family: var(--font-title);
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: var(--color-accent);
+}
+
+/* Etiquetas del encabezado y hero */
+.header__label,
+.hero__label {
+    font-family: var(--font-title);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+/* Encabezados de las secciones */
+.section__title {
+    font-family: var(--font-title);
+    font-size: clamp(1.6rem, 3vw, 2rem);
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: 0.02em;
+    color: var(--color-accent);
+}
+
+/* Títulos de servicios */
+.service-card__title {
+    font-family: var(--font-text);
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+/* Títulos de beneficios */
+.benefit__title {
+    font-family: var(--font-text);
+    font-size: 0.95rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+/* Textos de nosotros */
+.about__list {
+    font-family: var(--font-text);
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.9;
+}
+
+/* Nombres de testimonios */
+.testimonial__name {
+    font-family: var(--font-text);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+}
+
+/* Texto de llamada a la acción */
+.cta__quote {
+    font-family: var(--font-title);
+    font-size: clamp(1.1rem, 2vw, 1.4rem);
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+/* Navegación */
+.nav__list a {
+    font-family: var(--font-text);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+}
+
+/* Botones */
+.btn {
+    font-family: var(--font-text);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+/* Información de contacto */
+.contact__item {
+    font-family: var(--font-text);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Footer */
+.footer__copy,
+.footer__links {
+    font-family: var(--font-text);
+    font-size: 0.82rem;
+    line-height: 1.5;
+}
+
+/* Ajustes para dispositivos móviles */
+@media (max-width: 767px) {
+
+    body {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .hero__title {
+        font-size: 2rem;
+    }
+
+    .section__title {
+        font-size: 1.6rem;
+    }
+
+    .service-card__title {
+        font-size: 1rem;
+    }
+
+    .nav__list a {
+        font-size: 0.75rem;
+    }
+}
