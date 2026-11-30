@@ -1,6 +1,5 @@
 /* ==================================== */
 /* VARIABLES */
-/* Paleta, tipografía, radios y espaciado */
 /* ==================================== */
 
 :root {
@@ -10,7 +9,6 @@
     --color-accent: #4F6A57;
     --color-text: #2D2D2D;
 
-    /* Tintes derivados de la paleta para tarjetas más claras del wireframe */
     --color-primary-card: #b7c6bc;
     --color-primary-soft: #e4eeea;
     --color-primary-mid: #dce8e1;
@@ -36,7 +34,6 @@
 
 /* ==================================== */
 /* BASE */
-/* Reinicio mínimo y caja de la página */
 /* ==================================== */
 
 *,
@@ -56,16 +53,12 @@ body {
     background: var(--color-background);
     color: var(--color-text);
     font-family: var(--font-text);
-    font-size: 0.95rem;
-    line-height: 1.5;
+    font-size: 16px;
+    line-height: 1.7;
+    font-weight: 400;
 }
 
-h1,
-h2,
-h3,
-p,
-ul,
-figure {
+h1, h2, h3, p, ul, figure {
     margin: 0;
 }
 
@@ -91,7 +84,6 @@ main {
     margin: var(--space-section) 0;
 }
 
-/* Enlace visible solo con teclado */
 a:focus-visible,
 .btn:focus-visible {
     outline: 2px solid var(--color-accent);
@@ -100,19 +92,18 @@ a:focus-visible,
 
 /* ==================================== */
 /* BOTÓN */
-/* Acción reutilizada en header, hero y CTA */
 /* ==================================== */
 
 .btn {
     display: inline-block;
-    padding: 0.55rem 1.05rem;
+    padding: 0.6rem 1.15rem;
     border-radius: var(--radius-sm);
     background: var(--color-accent);
     color: var(--color-white);
     font-family: var(--font-text);
-    font-size: 0.75rem;
-    font-weight: 600;
-    letter-spacing: 0.06em;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
     line-height: 1.2;
     text-align: center;
 }
@@ -123,7 +114,6 @@ a:focus-visible,
 
 /* ==================================== */
 /* ICONOS Y PLACEHOLDERS */
-/* Imágenes, mapa y pictogramas de relleno */
 /* ==================================== */
 
 .icon {
@@ -154,7 +144,6 @@ a:focus-visible,
 }
 
 .media-placeholder figcaption,
-.contact__map p,
 .contact__map figcaption {
     font-size: 0.78rem;
     font-weight: 600;
@@ -163,7 +152,6 @@ a:focus-visible,
 
 /* ==================================== */
 /* HEADER */
-/* Barra superior: logo, menú y reserva */
 /* ==================================== */
 
 .header {
@@ -198,22 +186,22 @@ a:focus-visible,
     font-family: var(--font-title);
     font-size: 1.05rem;
     font-weight: 700;
-    letter-spacing: 0.14em;
+    letter-spacing: 0.04em;
+    line-height: 1.4;
 }
 
-/* Lista horizontal con separadores del wireframe */
 .nav__list {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    margin-top: 0.2rem;
 }
 
 .nav__list a {
-    font-size: 0.75rem;
+    font-family: var(--font-text);
+    font-size: 0.8rem;
     font-weight: 600;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.06em;
 }
 
 .nav__list li + li::before {
@@ -224,14 +212,13 @@ a:focus-visible,
 
 /* ==================================== */
 /* HERO */
-/* Dos columnas: mensaje e imagen principal */
 /* ==================================== */
 
 .hero {
     display: grid;
     grid-template-columns: 0.85fr 1.45fr;
     gap: var(--gap);
-    min-height: 210px;
+    align-items: stretch;
 }
 
 .hero__content {
@@ -239,8 +226,8 @@ a:focus-visible,
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 0.35rem;
-    padding: 1.5rem 1.25rem;
+    gap: 0.6rem;
+    padding: 1.75rem 1.5rem;
     border-radius: var(--radius-md);
     background: var(--color-secondary);
     text-align: center;
@@ -248,38 +235,52 @@ a:focus-visible,
 
 .hero__label {
     font-family: var(--font-title);
-    font-size: 1.15rem;
+    font-size: 0.95rem;
     font-weight: 700;
-    letter-spacing: 0.12em;
+    letter-spacing: 0.08em;
 }
 
 .hero__title {
-    font-family: var(--font-text);
-    font-size: 0.95rem;
-    font-weight: 500;
+    font-family: var(--font-title);
+    font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--color-accent);
 }
 
 .hero__text {
-    margin-bottom: 0.45rem;
-    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+    line-height: 1.6;
 }
 
 .media-placeholder--hero {
+    overflow: hidden;
     background: var(--color-primary);
+    min-height: 300px;
+}
+
+.hero__image {
+    width: 100%;
+    height: 100%;
+    min-height: 300px;
+    object-fit: cover;
+    border-radius: var(--radius-md);
 }
 
 /* ==================================== */
 /* SECCIONES */
-/* Título centrado compartido por los bloques */
 /* ==================================== */
 
 .section__title {
     margin-bottom: 1rem;
     font-family: var(--font-title);
-    font-size: 1.02rem;
+    font-size: clamp(1.4rem, 2.5vw, 1.8rem);
     font-weight: 700;
-    letter-spacing: 0.12em;
+    line-height: 1.3;
+    letter-spacing: 0.02em;
     text-align: center;
+    color: var(--color-accent);
 }
 
 .section__title--tight {
@@ -288,8 +289,14 @@ a:focus-visible,
 
 /* ==================================== */
 /* SERVICIOS */
-/* Cuatro tarjetas alternando color */
 /* ==================================== */
+
+.services__intro {
+    max-width: 700px;
+    margin: 0 auto 1.5rem;
+    text-align: center;
+    line-height: 1.7;
+}
 
 .services__grid {
     display: grid;
@@ -301,10 +308,10 @@ a:focus-visible,
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
     gap: 0.55rem;
-    min-height: 132px;
     padding: 1rem;
+    overflow: hidden;
     border-radius: var(--radius-md);
     box-shadow: var(--shadow);
     text-align: center;
@@ -318,16 +325,30 @@ a:focus-visible,
     background: var(--color-secondary);
 }
 
+.service-card__image {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: var(--radius-sm);
+    margin-bottom: 0.35rem;
+}
+
 .service-card__title {
     font-family: var(--font-text);
-    font-size: 0.78rem;
-    font-weight: 600;
-    letter-spacing: 0.06em;
+    font-size: 0.95rem;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: 0.04em;
+    color: var(--color-accent);
+}
+
+.service-card__text {
+    font-size: 0.88rem;
+    line-height: 1.6;
 }
 
 /* ==================================== */
 /* BENEFICIOS */
-/* Cuatro piezas con círculo a la izquierda */
 /* ==================================== */
 
 .benefits__grid {
@@ -346,22 +367,10 @@ a:focus-visible,
     box-shadow: var(--shadow);
 }
 
-/* Tonos del wireframe: menta, salvia, casi blanco y beige */
-.benefit:nth-child(1) {
-    background: var(--color-primary-soft);
-}
-
-.benefit:nth-child(2) {
-    background: var(--color-primary-mid);
-}
-
-.benefit:nth-child(3) {
-    background: var(--color-primary-pale);
-}
-
-.benefit:nth-child(4) {
-    background: var(--color-secondary-soft);
-}
+.benefit:nth-child(1) { background: var(--color-primary-soft); }
+.benefit:nth-child(2) { background: var(--color-primary-mid); }
+.benefit:nth-child(3) { background: var(--color-primary-pale); }
+.benefit:nth-child(4) { background: var(--color-secondary-soft); }
 
 .benefit__dot {
     flex-shrink: 0;
@@ -373,14 +382,14 @@ a:focus-visible,
 
 .benefit__title {
     font-family: var(--font-text);
-    font-size: 0.78rem;
+    font-size: 0.85rem;
     font-weight: 600;
+    line-height: 1.5;
     letter-spacing: 0.05em;
 }
 
 /* ==================================== */
 /* NOSOTROS */
-/* Imagen a la izquierda y lista a la derecha */
 /* ==================================== */
 
 .about__layout {
@@ -403,13 +412,13 @@ a:focus-visible,
 .about__list {
     display: flex;
     flex-direction: column;
-    gap: 0.35rem;
-    font-size: 0.92rem;
+    gap: 0.2rem;
+    font-size: 1rem;
+    line-height: 1.9;
 }
 
 /* ==================================== */
 /* TESTIMONIOS */
-/* Tres tarjetas con avatar y líneas */
 /* ==================================== */
 
 .testimonials__grid {
@@ -455,9 +464,9 @@ a:focus-visible,
 }
 
 .testimonial__name {
-    font-size: 0.68rem;
-    font-weight: 600;
-    letter-spacing: 0.04em;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
 }
 
 .testimonial__lines {
@@ -472,22 +481,12 @@ a:focus-visible,
     background: rgba(45, 45, 45, 0.18);
 }
 
-.testimonial__lines span:nth-child(1) {
-    width: 100%;
-}
-
-.testimonial__lines span:nth-child(2) {
-    width: 88%;
-}
-
-.testimonial__lines span:nth-child(3) {
-    width: 64%;
-    margin-bottom: 0;
-}
+.testimonial__lines span:nth-child(1) { width: 100%; }
+.testimonial__lines span:nth-child(2) { width: 88%; }
+.testimonial__lines span:nth-child(3) { width: 64%; margin-bottom: 0; }
 
 /* ==================================== */
 /* LLAMADA A LA ACCIÓN */
-/* Franja centrada con cita y botón */
 /* ==================================== */
 
 .cta {
@@ -497,15 +496,21 @@ a:focus-visible,
     text-align: center;
 }
 
+.cta .section__title {
+    color: var(--color-text);
+}
+
 .cta__quote {
     margin-bottom: 0.9rem;
-    font-size: 0.95rem;
+    font-family: var(--font-title);
+    font-size: clamp(1.1rem, 2vw, 1.4rem);
+    font-weight: 700;
     font-style: italic;
+    line-height: 1.5;
 }
 
 /* ==================================== */
 /* CONTACTO */
-/* Datos, divisor, mapa y redes */
 /* ==================================== */
 
 .contact__layout {
@@ -526,7 +531,8 @@ a:focus-visible,
     display: flex;
     align-items: center;
     gap: 0.6rem;
-    font-size: 0.92rem;
+    font-size: 0.95rem;
+    line-height: 1.6;
 }
 
 .contact__divider {
@@ -576,7 +582,6 @@ a:focus-visible,
 
 /* ==================================== */
 /* FOOTER */
-/* Pie oscuro con crédito y enlaces legales */
 /* ==================================== */
 
 .footer {
@@ -598,8 +603,10 @@ a:focus-visible,
     margin-bottom: 0.15rem;
 }
 
-.footer__copy {
+.footer__copy,
+.footer__links {
     font-size: 0.82rem;
+    line-height: 1.5;
 }
 
 .footer__links {
@@ -608,7 +615,6 @@ a:focus-visible,
     display: flex;
     align-items: center;
     gap: 0.55rem;
-    font-size: 0.8rem;
 }
 
 .footer__links a:hover {
@@ -616,8 +622,7 @@ a:focus-visible,
 }
 
 /* ==================================== */
-/* TABLET */
-/* 768px a 1024px: grillas de cuatro pasan a dos */
+/* TABLET (hasta 1024px) */
 /* ==================================== */
 
 @media (max-width: 1024px) {
@@ -646,13 +651,14 @@ a:focus-visible,
 }
 
 /* ==================================== */
-/* MOBILE */
-/* Menos de 768px: una columna y encabezado apilado */
+/* MOBILE (menos de 768px) */
 /* ==================================== */
 
 @media (max-width: 767px) {
     body {
         padding: 0.85rem 0.85rem 1.5rem;
+        font-size: 15px;
+        line-height: 1.6;
     }
 
     .header {
@@ -680,6 +686,10 @@ a:focus-visible,
         gap: 0.35rem 0;
     }
 
+    .nav__list a {
+        font-size: 0.75rem;
+    }
+
     .hero,
     .about__layout,
     .testimonials__grid,
@@ -688,9 +698,21 @@ a:focus-visible,
         grid-template-columns: 1fr;
     }
 
+    .hero__title {
+        font-size: 1.9rem;
+    }
+
     .media-placeholder--hero,
+    .hero__image {
+        min-height: 220px;
+    }
+
     .media-placeholder--about {
         min-height: 180px;
+    }
+
+    .service-card__image {
+        height: 190px;
     }
 
     .footer {
@@ -704,259 +726,5 @@ a:focus-visible,
     .footer__links {
         grid-column: auto;
         justify-self: center;
-    }
-}
-
-
-/* 
-   TIPOGRAFÍA Y JERARQUÍA VISUAL
-   Proyecto SPA_ZAMA
-   
-
-/* Texto general */
-body {
-    font-family: var(--font-text);
-    font-size: 16px;
-    line-height: 1.7;
-    font-weight: 400;
-}
-
-/* Título principal */
-.hero__title {
-    font-family: var(--font-title);
-    font-size: clamp(2rem, 4vw, 2.8rem);
-    font-weight: 700;
-    line-height: 1.2;
-    letter-spacing: -0.02em;
-    color: var(--color-accent);
-}
-
-/* Etiquetas del encabezado y hero */
-.header__label,
-.hero__label {
-    font-family: var(--font-title);
-    font-weight: 700;
-    letter-spacing: 0.04em;
-}
-
-/* Encabezados de las secciones */
-.section__title {
-    font-family: var(--font-title);
-    font-size: clamp(1.6rem, 3vw, 2rem);
-    font-weight: 700;
-    line-height: 1.3;
-    letter-spacing: 0.02em;
-    color: var(--color-accent);
-}
-
-/* Títulos de servicios */
-.service-card__title {
-    font-family: var(--font-text);
-    font-size: 1rem;
-    font-weight: 700;
-    line-height: 1.4;
-}
-
-/* Títulos de beneficios */
-.benefit__title {
-    font-family: var(--font-text);
-    font-size: 0.95rem;
-    font-weight: 600;
-    line-height: 1.4;
-}
-
-/* Textos de nosotros */
-.about__list {
-    font-family: var(--font-text);
-    font-size: 1rem;
-    font-weight: 400;
-    line-height: 1.9;
-}
-
-/* Nombres de testimonios */
-.testimonial__name {
-    font-family: var(--font-text);
-    font-size: 0.8rem;
-    font-weight: 700;
-    letter-spacing: 0.03em;
-}
-
-/* Texto de llamada a la acción */
-.cta__quote {
-    font-family: var(--font-title);
-    font-size: clamp(1.1rem, 2vw, 1.4rem);
-    font-weight: 700;
-    line-height: 1.5;
-}
-
-/* Navegación */
-.nav__list a {
-    font-family: var(--font-text);
-    font-size: 0.8rem;
-    font-weight: 600;
-    letter-spacing: 0.06em;
-}
-
-/* Botones */
-.btn {
-    font-family: var(--font-text);
-    font-size: 0.85rem;
-    font-weight: 700;
-    letter-spacing: 0.04em;
-}
-
-/* Información de contacto */
-.contact__item {
-    font-family: var(--font-text);
-    font-size: 0.95rem;
-    line-height: 1.6;
-}
-
-/* Footer */
-.footer__copy,
-.footer__links {
-    font-family: var(--font-text);
-    font-size: 0.82rem;
-    line-height: 1.5;
-}
-
-/* Ajustes para dispositivos móviles */
-@media (max-width: 767px) {
-
-    body {
-        font-size: 15px;
-        line-height: 1.6;
-    }
-
-    .hero__title {
-        font-size: 2rem;
-    }
-
-    .section__title {
-        font-size: 1.6rem;
-    }
-
-    .service-card__title {
-        font-size: 1rem;
-    }
-
-    .nav__list a {
-        font-size: 0.75rem;
-    }
-}
-
-
-/* ====================================
-   CONTENIDO SPA ZAMA
-   FE-04, FE-05 Y FE-06
-==================================== */
-
-/* HERO */
-.hero__title {
-    font-family: var(--font-title);
-    font-size: clamp(2rem, 4vw, 2.8rem);
-    font-weight: 700;
-    line-height: 1.2;
-    color: var(--color-accent);
-}
-
-.hero__text {
-    font-size: 1rem;
-    line-height: 1.7;
-}
-
-/* IMAGEN PRINCIPAL */
-.media-placeholder--hero {
-    overflow: hidden;
-    min-height: 280px;
-}
-
-.media-placeholder--hero img {
-    width: 100%;
-    height: 100%;
-    min-height: 280px;
-    object-fit: cover;
-    border-radius: var(--radius-md);
-}
-
-/* INTRODUCCIÓN DE SERVICIOS */
-.services__intro {
-    max-width: 700px;
-    margin: 0 auto 1.5rem;
-    text-align: center;
-    line-height: 1.7;
-}
-
-/* TARJETAS DE SERVICIOS */
-.service-card {
-    overflow: hidden;
-    justify-content: flex-start;
-}
-
-.service-card img {
-    width: 100%;
-    height: 145px;
-    object-fit: cover;
-    border-radius: var(--radius-sm);
-}
-
-.service-card__title {
-    font-size: 0.95rem;
-    font-weight: 700;
-    color: var(--color-accent);
-}
-
-.service-card__text {
-    font-size: 0.88rem;
-    line-height: 1.6;
-}
-
-/* BENEFICIOS */
-.benefit__title {
-    font-size: 0.85rem;
-    line-height: 1.5;
-}
-
-/* AJUSTES PARA CELULARES */
-@media (max-width: 767px) {
-    .hero__title {
-        font-size: 2rem;
-    }
-
-    .service-card img {
-        height: 190px;
-    }
-
-    .media-placeholder--hero img {
-        min-height: 200px;
-    }
-}
-
-/* IMAGEN PRINCIPAL */
-.hero__image {
-    width: 100%;
-    height: 100%;
-    min-height: 300px;
-    object-fit: cover;
-    border-radius: 16px;
-}
-
-/* IMÁGENES DE SERVICIOS */
-.service-card__image {
-    width: 100%;
-    height: 190px;
-    object-fit: cover;
-    border-radius: 12px;
-    margin-bottom: 15px;
-}
-
-/* AJUSTES PARA CELULARES */
-@media (max-width: 600px) {
-    .hero__image {
-        min-height: 220px;
-    }
-
-    .service-card__image {
-        height: 160px;
     }
 }
