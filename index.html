@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SPA Zama</title>
+    <title>SPA</title>
+    <!-- Playfair Display (títulos) e Inter (texto). Sin librerías ni frameworks. -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
@@ -11,7 +12,11 @@
 </head>
 <body>
 
+    <!-- ===================================================== -->
     <!-- HEADER -->
+    <!-- Navegación principal de la landing page -->
+    <!-- Logo, menú (Inicio, Servicios, Nosotros, Contacto) y Reservar -->
+    <!-- ===================================================== -->
     <header class="header">
         <a class="header__logo" href="#inicio">LOGO</a>
 
@@ -32,85 +37,163 @@
 
     <main>
 
+        <!-- ===================================================== -->
         <!-- HERO -->
+        <!-- Mensaje principal a la izquierda e imagen a la derecha -->
+        <!-- ===================================================== -->
         <section class="hero" id="inicio" aria-labelledby="hero-title">
-            <div class="hero__content">
-                <p class="hero__label">BIENVENIDO A SPA ZAMA</p>
-                <h1 class="hero__title" id="hero-title">Regálate un momento para renovar tu bienestar</h1>
-                <p class="hero__text">
-                    Encuentra el equilibrio entre cuerpo y mente con nuestros
-                    tratamientos de relajación y cuidado personal. Disfruta
-                    de un espacio diseñado para desconectarte del estrés
-                    y dedicarte tiempo.
-                </p>
-                <a class="btn" href="#contacto">RESERVA TU EXPERIENCIA</a>
-            </div>
+            
+<!-- HERO -->
+<section class="hero" id="inicio" aria-labelledby="hero-title">
+    <div class="hero__content">
+        <p class="hero__label">BIENVENIDO A SPA ZAMA</p>
 
-            <figure class="media-placeholder media-placeholder--hero">
-                <img src="img/Hero.png" alt="Ambiente relajante del SPA" class="hero__image">
-            </figure>
-        </section>
+        <h1 class="hero__title" id="hero-title">
+            Regálate un momento para renovar tu bienestar
+        </h1>
 
+        <p class="hero__text">
+            Encuentra el equilibrio entre cuerpo y mente con nuestros
+            tratamientos de relajación y cuidado personal. Disfruta
+            de un espacio diseñado para desconectarte del estrés
+            y dedicarte tiempo.
+        </p>
+
+        <a class="btn" href="#contacto">
+            RESERVA TU EXPERIENCIA
+        </a>
+    </div>
+
+    <figure class="media-placeholder media-placeholder--hero">
+    <img src="img/Hero.png"
+         alt="Ambiente relajante del SPA"
+         class="hero__image">
+</figure>
+</section>
+
+
+        <!-- ===================================================== -->
         <!-- SERVICIOS -->
-        <section id="servicios" aria-labelledby="servicios-title">
-            <h2 class="section__title" id="servicios-title">NUESTROS SERVICIOS</h2>
-            <p class="services__intro">
-                Ofrecemos tratamientos diseñados para favorecer la relajación,
-                el cuidado personal y el bienestar en un ambiente tranquilo
-                y acogedor.
+        <!-- Cuatro tarjetas con placeholder de imagen -->
+        <!-- ===================================================== -->
+        
+<!-- SERVICIOS -->
+<section id="servicios" aria-labelledby="servicios-title">
+
+    <h2 class="section__title" id="servicios-title">
+        NUESTROS SERVICIOS
+    </h2>
+
+    <p class="services__intro">
+        Ofrecemos tratamientos diseñados para favorecer la relajación,
+        el cuidado personal y el bienestar en un ambiente tranquilo
+        y acogedor.
+    </p>
+
+    <div class="services__grid">
+
+        <article class="service-card">
+            <img src="img/Masaje.png"
+                 alt="Masaje relajante">
+            <h3 class="service-card__title">
+                MASAJES RELAJANTES
+            </h3>
+            <p class="service-card__text">
+                Disfruta de un momento de tranquilidad y ayuda a liberar
+                las tensiones del día.
             </p>
+        </article>
 
-            <div class="services__grid">
-                <article class="service-card">
-                    <img class="service-card__image" src="img/Masaje.png" alt="Masaje relajante">
-                    <h3 class="service-card__title">MASAJES RELAJANTES</h3>
-                    <p class="service-card__text">Disfruta de un momento de tranquilidad y ayuda a liberar las tensiones del día.</p>
-                </article>
+        <article class="service-card">
+            <img src="img/Facial.png"
+                 alt="Tratamiento facial">
+            <h3 class="service-card__title">
+                TRATAMIENTOS FACIALES
+            </h3>
+            <p class="service-card__text">
+                Cuida tu piel mediante tratamientos enfocados en
+                limpieza e hidratación.
+            </p>
+        </article>
 
-                <article class="service-card">
-                    <img class="service-card__image" src="img/Facial.png" alt="Tratamiento facial">
-                    <h3 class="service-card__title">TRATAMIENTOS FACIALES</h3>
-                    <p class="service-card__text">Cuida tu piel mediante tratamientos enfocados en limpieza e hidratación.</p>
-                </article>
+        <article class="service-card">
+            <img src="img/Corporal.png"
+                 alt="Tratamiento corporal">
+            <h3 class="service-card__title">
+                TRATAMIENTOS CORPORALES
+            </h3>
+            <p class="service-card__text">
+                Dedica tiempo al cuidado de tu cuerpo con experiencias
+                de bienestar personal.
+            </p>
+        </article>
 
-                <article class="service-card">
-                    <img class="service-card__image" src="img/Corporal.png" alt="Tratamiento corporal">
-                    <h3 class="service-card__title">TRATAMIENTOS CORPORALES</h3>
-                    <p class="service-card__text">Dedica tiempo al cuidado de tu cuerpo con experiencias de bienestar personal.</p>
-                </article>
+        <article class="service-card">
+            <img src="img/Aromaterapia.jpg"
+                 alt="Aromaterapia con aceites esenciales">
+            <h3 class="service-card__title">
+                AROMATERAPIA
+            </h3>
+            <p class="service-card__text">
+                Complementa tu descanso con aromas agradables
+                y una experiencia relajante.
+            </p>
+        </article>
 
-                <article class="service-card">
-                    <img class="service-card__image" src="img/Aromaterapia.png" alt="Aromaterapia con aceites esenciales">
-                    <h3 class="service-card__title">AROMATERAPIA</h3>
-                    <p class="service-card__text">Complementa tu descanso con aromas agradables y una experiencia relajante.</p>
-                </article>
-            </div>
-        </section>
+    </div>
+</section>
 
+
+        <!-- ===================================================== -->
         <!-- BENEFICIOS -->
-        <section id="beneficios" aria-labelledby="beneficios-title">
-            <h2 class="section__title" id="beneficios-title">BENEFICIOS DE SPA ZAMA</h2>
-            <div class="benefits__grid">
-                <article class="benefit">
-                    <span class="benefit__dot" aria-hidden="true"></span>
-                    <h3 class="benefit__title">RELAJACIÓN Y DESCANSO</h3>
-                </article>
-                <article class="benefit">
-                    <span class="benefit__dot" aria-hidden="true"></span>
-                    <h3 class="benefit__title">CUIDADO PERSONAL</h3>
-                </article>
-                <article class="benefit">
-                    <span class="benefit__dot" aria-hidden="true"></span>
-                    <h3 class="benefit__title">BIENESTAR INTEGRAL</h3>
-                </article>
-                <article class="benefit">
-                    <span class="benefit__dot" aria-hidden="true"></span>
-                    <h3 class="benefit__title">ESPACIO TRANQUILO</h3>
-                </article>
-            </div>
-        </section>
+        <!-- Cuatro tarjetas horizontales con círculo indicador -->
+        <!-- ===================================================== -->
+        
+<!-- BENEFICIOS -->
+<section id="beneficios" aria-labelledby="beneficios-title">
 
+    <h2 class="section__title" id="beneficios-title">
+        BENEFICIOS DE SPA ZAMA
+    </h2>
+
+    <div class="benefits__grid">
+
+        <article class="benefit">
+            <span class="benefit__dot" aria-hidden="true"></span>
+            <h3 class="benefit__title">
+                RELAJACIÓN Y DESCANSO
+            </h3>
+        </article>
+
+        <article class="benefit">
+            <span class="benefit__dot" aria-hidden="true"></span>
+            <h3 class="benefit__title">
+                CUIDADO PERSONAL
+            </h3>
+        </article>
+
+        <article class="benefit">
+            <span class="benefit__dot" aria-hidden="true"></span>
+            <h3 class="benefit__title">
+                BIENESTAR INTEGRAL
+            </h3>
+        </article>
+
+        <article class="benefit">
+            <span class="benefit__dot" aria-hidden="true"></span>
+            <h3 class="benefit__title">
+                ESPACIO TRANQUILO
+            </h3>
+        </article>
+
+    </div>
+</section>
+
+
+        <!-- ===================================================== -->
         <!-- NOSOTROS -->
+        <!-- Imagen del spa a la izquierda y puntos descriptivos a la derecha -->
+        <!-- ===================================================== -->
         <section id="nosotros" aria-labelledby="nosotros-title">
             <h2 class="section__title" id="nosotros-title">NOSOTROS</h2>
             <div class="about__layout">
@@ -134,7 +217,10 @@
             </div>
         </section>
 
+        <!-- ===================================================== -->
         <!-- TESTIMONIOS -->
+        <!-- Tres tarjetas con avatar y líneas de texto placeholder -->
+        <!-- ===================================================== -->
         <section id="testimonios" aria-labelledby="testimonios-title">
             <h2 class="section__title" id="testimonios-title">TESTIMONIOS</h2>
             <div class="testimonials__grid">
@@ -148,9 +234,12 @@
                         </span>
                         <p class="testimonial__name">CLIENTE 1</p>
                     </div>
-                    <div class="testimonial__lines" aria-hidden="true"><span></span><span></span><span></span></div>
+                    <div class="testimonial__lines" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
                 </article>
-
                 <article class="testimonial" aria-label="Testimonio de cliente 2">
                     <div class="testimonial__person">
                         <span class="testimonial__avatar" aria-hidden="true">
@@ -161,9 +250,12 @@
                         </span>
                         <p class="testimonial__name">CLIENTE 2</p>
                     </div>
-                    <div class="testimonial__lines" aria-hidden="true"><span></span><span></span><span></span></div>
+                    <div class="testimonial__lines" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
                 </article>
-
                 <article class="testimonial" aria-label="Testimonio de cliente 3">
                     <div class="testimonial__person">
                         <span class="testimonial__avatar" aria-hidden="true">
@@ -174,19 +266,29 @@
                         </span>
                         <p class="testimonial__name">CLIENTE 3</p>
                     </div>
-                    <div class="testimonial__lines" aria-hidden="true"><span></span><span></span><span></span></div>
+                    <div class="testimonial__lines" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
                 </article>
             </div>
         </section>
 
+        <!-- ===================================================== -->
         <!-- LLAMADA A LA ACCIÓN -->
+        <!-- Franja destacada con frase y botón de reserva -->
+        <!-- ===================================================== -->
         <section class="cta" aria-labelledby="cta-title">
             <h2 class="section__title section__title--tight" id="cta-title">LLAMADA A LA ACCIÓN</h2>
             <p class="cta__quote">"Agenda tu experiencia de bienestar hoy"</p>
             <a class="btn" href="#contacto">RESERVAR CITA</a>
         </section>
 
+        <!-- ===================================================== -->
         <!-- CONTACTO -->
+        <!-- Datos, mapa de ubicación y redes sociales -->
+        <!-- ===================================================== -->
         <section id="contacto" aria-labelledby="contacto-title">
             <h2 class="section__title" id="contacto-title">CONTACTO</h2>
             <div class="contact__layout">
@@ -222,6 +324,7 @@
 
                 <span class="contact__divider" aria-hidden="true"></span>
 
+                <!-- Placeholder visual del mapa -->
                 <figure class="contact__map">
                     <svg class="icon icon--lg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                         <path d="M12 21s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10z" fill="none" stroke="currentColor" stroke-width="1.5"></path>
@@ -263,7 +366,10 @@
         </section>
     </main>
 
+    <!-- ===================================================== -->
     <!-- FOOTER -->
+    <!-- Crédito del sitio y enlaces legales -->
+    <!-- ===================================================== -->
     <footer class="footer">
         <div class="footer__center">
             <p class="footer__label">FOOTER</p>
