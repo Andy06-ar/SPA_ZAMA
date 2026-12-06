@@ -1,790 +1,163 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="ZAMA Spa: tratamientos de relajación, cuidado personal y bienestar.">
-    <title>ZAMA Spa | Bienestar y relajación</title>
-
-    <!-- Tipografías -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ZAMÁ Massage & Spa en Puebla: masajes, tratamientos faciales y corporales, y aromaterapia para renovar tu bienestar.">
+<meta name="theme-color" content="#0A0A0A">
+<meta name="color-scheme" content="dark">
+<title>ZAMÁ Massage & Spa | El amanecer de tu bienestar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-    <!-- HEADER -->
-    <header class="header">
-        <a class="header__logo" href="#inicio" aria-label="ZAMA Massage & Spa, inicio">
-            <img src="img/logo.jpg" alt="ZAMA Massage & Spa" width="150" height="150">
-        <a class="header__logo" href="#inicio" aria-label="ZAMA Spa, ir al inicio">
-            ZAMA SPA
-        </a>
+<header class="header">
+  <div class="container header__in">
+    <a class="header__logo" href="#inicio" aria-label="ZAMÁ Massage & Spa, inicio"><img src="img/logo.jpg" alt="ZAMÁ Massage & Spa" width="58" height="58"></a>
+    <nav class="nav" aria-label="Navegación principal">
+      <ul class="nav__list">
+        <li><a href="#inicio">INICIO</a></li>
+        <li><a href="#servicios">SERVICIOS</a></li>
+        <li><a href="#nosotros">NOSOTROS</a></li>
+        <li><a href="#testimonios">OPINIONES</a></li>
+        <li><a href="#contacto">CONTACTO</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--fill header__btn" href="#contacto">Reservar</a>
+    <button class="burger" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
 
-        <nav class="header__nav" aria-label="Navegación principal">
-            <ul class="nav__list">
-                <li><a href="#inicio">INICIO</a></li>
-                <li><a href="#servicios">SERVICIOS</a></li>
-                <li><a href="#nosotros">NOSOTROS</a></li>
-                <li><a href="#contacto">CONTACTO</a></li>
-            </ul>
-        </nav>
-
-        <a class="btn header__button" href="#contacto">RESERVAR</a>
-    </header>
-
-    <main>
-
-                <!-- ===================================================== -->
-        <!-- HERO -->
-        <section class="hero" id="inicio" aria-labelledby="hero-title">
-            <div class="hero__content">
-                <p class="hero__label">BIENVENIDO A SPA ZAMA</p>
-
-                <h1 class="hero__title" id="hero-title">
-                    Regálate un momento para renovar tu bienestar
-                </h1>
-
-                <p class="hero__text">
-                    Encuentra el equilibrio entre cuerpo y mente con nuestros
-                    tratamientos de relajación y cuidado personal. Disfruta
-                    de un espacio diseñado para desconectarte del estrés
-                    y dedicarte tiempo.
-                </p>
-
-                <a class="btn" href="#contacto">
-                    RESERVA TU EXPERIENCIA
-                </a>
-            </div>
-
-            <figure class="media-placeholder media-placeholder--hero">
-                <img src="img/Hero.png"
-                     alt="Ambiente relajante del SPA"
-                     class="hero__image">
-            </figure>
-        </section>
-
-
-        <!-- ===================================================== -->
-        <!-- SERVICIOS -->
-        <!-- Cuatro tarjetas con placeholder de imagen -->
-        <!-- ===================================================== -->
-        
-<!-- SERVICIOS -->
-<section id="servicios" aria-labelledby="servicios-title">
-
-    <h2 class="section__title" id="servicios-title">
-        NUESTROS SERVICIOS
-    </h2>
-
-    <p class="services__intro">
-        Ofrecemos tratamientos diseñados para favorecer la relajación,
-        el cuidado personal y el bienestar en un ambiente tranquilo
-        y acogedor.
-    </p>
-
-    <div class="services__grid">
-
-        <article class="service-card">
-            <img src="img/Masaje.png"
-                 alt="Masaje relajante">
-            <h3 class="service-card__title">
-                MASAJES RELAJANTES
-            </h3>
-            <p class="service-card__text">
-                Disfruta de un momento de tranquilidad y ayuda a liberar
-                las tensiones del día.
-            </p>
-        </article>
-
-        <article class="service-card">
-            <img src="img/Facial.png"
-                 alt="Tratamiento facial">
-            <h3 class="service-card__title">
-                TRATAMIENTOS FACIALES
-            </h3>
-            <p class="service-card__text">
-                Cuida tu piel mediante tratamientos enfocados en
-                limpieza e hidratación.
-            </p>
-        </article>
-
-        <article class="service-card">
-            <img src="img/Corporal.png"
-                 alt="Tratamiento corporal">
-            <h3 class="service-card__title">
-                TRATAMIENTOS CORPORALES
-            </h3>
-            <p class="service-card__text">
-                Dedica tiempo al cuidado de tu cuerpo con experiencias
-                de bienestar personal.
-            </p>
-        </article>
-
-        <article class="service-card">
-            <img src="img/Aromaterapia.png"
-                 alt="Aromaterapia con aceites esenciales">
-            <h3 class="service-card__title">
-                AROMATERAPIA
-            </h3>
-            <p class="service-card__text">
-                Complementa tu descanso con aromas agradables
-                y una experiencia relajante.
-            </p>
-        </article>
-
+<main>
+<section class="hero" id="inicio" aria-labelledby="hero-title">
+  <div class="container hero__grid">
+    <div class="reveal">
+      <span class="eyebrow">Bienvenido a ZAMÁ Massage & Spa</span>
+      <h1 id="hero-title">Regálate un momento para <span class="text-gradient">renovar tu bienestar</span></h1>
+      <p class="lead">Encuentra el equilibrio entre cuerpo y mente con nuestros tratamientos de relajación y cuidado personal, en un espacio diseñado para desconectarte del estrés.</p>
+      <div class="hero__cta">
+        <a class="btn btn--fill" href="#contacto">Reserva tu experiencia</a>
+        <a class="btn btn--outline" href="#servicios">Ver servicios</a>
+      </div>
+      <div class="chips"><span>Masajes</span><span>Faciales</span><span>Corporales</span><span>Aromaterapia</span></div>
     </div>
+    <div class="arch reveal">
+      <img src="img/Hero.png" alt="Sala de masajes con camilla, plantas y luz cálida">
+      <div class="arch__badge"><small>Puebla, México</small>El amanecer de tu bienestar</div>
+    </div>
+  </div>
 </section>
 
+<div class="marquee" aria-hidden="true"><div class="marquee__track">
+  <span>RELAJACIÓN Y DESCANSO</span><span>CUIDADO PERSONAL</span><span>BIENESTAR INTEGRAL</span><span>ESPACIO TRANQUILO</span>
+  <span>RELAJACIÓN Y DESCANSO</span><span>CUIDADO PERSONAL</span><span>BIENESTAR INTEGRAL</span><span>ESPACIO TRANQUILO</span>
+</div></div>
 
-        <!-- ===================================================== -->
-        <!-- BENEFICIOS -->
-        <!-- Cuatro tarjetas horizontales con círculo indicador -->
-        <!-- ===================================================== -->
-        
-<!-- BENEFICIOS -->
-<section id="beneficios" aria-labelledby="beneficios-title">
-
-    <h2 class="section__title" id="beneficios-title">
-        BENEFICIOS DE SPA ZAMA
-    </h2>
-
-    <div class="benefits__grid">
-
-        <article class="benefit">
-            <span class="benefit__dot" aria-hidden="true"></span>
-            <h3 class="benefit__title">
-                RELAJACIÓN Y DESCANSO
-            </h3>
-        </article>
-
-        <article class="benefit">
-            <span class="benefit__dot" aria-hidden="true"></span>
-            <h3 class="benefit__title">
-                CUIDADO PERSONAL
-            </h3>
-        </article>
-
-        <article class="benefit">
-            <span class="benefit__dot" aria-hidden="true"></span>
-            <h3 class="benefit__title">
-                BIENESTAR INTEGRAL
-            </h3>
-        </article>
-
-        <article class="benefit">
-            <span class="benefit__dot" aria-hidden="true"></span>
-            <h3 class="benefit__title">
-                ESPACIO TRANQUILO
-            </h3>
-        </article>
-
+<section class="section" id="servicios" aria-labelledby="servicios-title">
+  <div class="container center">
+    <span class="eyebrow">Tratamientos</span>
+    <h2 class="title text-gradient" id="servicios-title">Nuestros servicios</h2>
+    <div class="divider"></div>
+    <p class="intro">Tratamientos diseñados para favorecer la relajación, el cuidado personal y el bienestar en un ambiente tranquilo y acogedor.</p>
+    <div class="services" style="text-align:left">
+      <article class="card reveal" tabindex="0"><span class="card__num">01</span><img src="img/Masaje.png" alt="Masaje relajante" loading="lazy"><div class="card__body"><h3>Masajes relajantes</h3><p>Un momento de tranquilidad para liberar las tensiones del día.</p></div></article>
+      <article class="card reveal" tabindex="0"><span class="card__num">02</span><img src="img/Facial.png" alt="Tratamiento facial" loading="lazy"><div class="card__body"><h3>Tratamientos faciales</h3><p>Cuida tu piel con tratamientos enfocados en limpieza e hidratación.</p></div></article>
+      <article class="card reveal" tabindex="0"><span class="card__num">03</span><img src="img/Corporal.png" alt="Tratamiento corporal con aceites" loading="lazy"><div class="card__body"><h3>Tratamientos corporales</h3><p>Dedica tiempo al cuidado de tu cuerpo con experiencias de bienestar.</p></div></article>
+      <article class="card reveal" tabindex="0"><span class="card__num">04</span><img src="img/Aromaterapia.png" alt="Aromaterapia con aceites esenciales" loading="lazy"><div class="card__body"><h3>Aromaterapia</h3><p>Complementa tu descanso con aromas agradables y relajantes.</p></div></article>
     </div>
+  </div>
 </section>
 
-
-        <!-- ===================================================== -->
-        <!-- NOSOTROS -->
-        <!-- Imagen del spa a la izquierda y tarjetas descriptivas a la derecha -->
-        <!-- ===================================================== -->
-        <section id="nosotros" aria-labelledby="nosotros-title">
-            <h2 class="section__title" id="nosotros-title">NOSOTROS</h2>
-            <p class="about__intro">
-                En SPA ZAMA creemos que el bienestar empieza con un momento
-                de pausa. Creamos un espacio donde el cuerpo descansa,
-                la mente se aquieta y cada visita se siente como un regalo.
-            </p>
-
-            <div class="about__layout">
-                <figure class="media-placeholder media-placeholder--about">
-                    <img src="img/hero.jpg"
-                         alt="Sala de masajes con cortinas blancas, luces cálidas y camilla"
-                         class="about__image">
-                </figure>
-
-                <div class="about__content">
-                    <article class="about__card">
-                        <span class="about__number" aria-hidden="true">01</span>
-                        <h3 class="about__card-title">Nuestra historia</h3>
-                        <p class="about__card-text">
-                            SPA ZAMA nació del deseo de ofrecer un refugio frente
-                            al ritmo acelerado del día a día, con tratamientos
-                            pensados para cuidar de ti en un ambiente cálido
-                            y tranquilo.
-                        </p>
-                    </article>
-
-                    <article class="about__card">
-                        <span class="about__number" aria-hidden="true">02</span>
-                        <h3 class="about__card-title">Misión</h3>
-                        <p class="about__card-text">
-                            Brindar experiencias de relajación y cuidado personal
-                            que ayuden a nuestros clientes a liberar el estrés
-                            y recuperar su equilibrio.
-                        </p>
-                    </article>
-
-                    <article class="about__card">
-                        <span class="about__number" aria-hidden="true">03</span>
-                        <h3 class="about__card-title">Visión</h3>
-                        <p class="about__card-text">
-                            Ser el spa de referencia en nuestra comunidad,
-                            reconocido por la calidez de su atención y la calidad
-                            de sus tratamientos.
-                        </p>
-                    </article>
-
-                    <article class="about__card">
-                        <span class="about__number" aria-hidden="true">04</span>
-                        <h3 class="about__card-title">Valores</h3>
-                        <ul class="about__values">
-                            <li>Calidez</li>
-                            <li>Respeto</li>
-                            <li>Calidad</li>
-                            <li>Bienestar</li>
-                        </ul>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- ===================================================== -->
-        <!-- TESTIMONIOS -->
-        <!-- Tres tarjetas con avatar y líneas de texto placeholder -->
-        <!-- ===================================================== -->
-        <section id="testimonios" aria-labelledby="testimonios-title">
-            <h2 class="section__title" id="testimonios-title">TESTIMONIOS</h2>
-            <div class="testimonials__grid">
-                <article class="testimonial" aria-label="Testimonio de cliente 1">
-                    <div class="testimonial__person">
-                        <span class="testimonial__avatar" aria-hidden="true">
-                            <svg class="icon icon--sm" viewBox="0 0 24 24" focusable="false">
-                                <circle cx="12" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6"></circle>
-                                <path d="M5.5 19.2c1.4-2.8 3.6-4.2 6.5-4.2s5.1 1.4 6.5 4.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
-                            </svg>
-                        </span>
-                        <p class="testimonial__name">CLIENTE 1</p>
-                    </div>
-                    <div class="testimonial__lines" aria-hidden="true">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </div>
-                </article>
-                <article class="testimonial" aria-label="Testimonio de cliente 2">
-                    <div class="testimonial__person">
-                        <span class="testimonial__avatar" aria-hidden="true">
-                            <svg class="icon icon--sm" viewBox="0 0 24 24" focusable="false">
-                                <circle cx="12" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6"></circle>
-                                <path d="M5.5 19.2c1.4-2.8 3.6-4.2 6.5-4.2s5.1 1.4 6.5 4.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
-                            </svg>
-                        </span>
-                        <p class="testimonial__name">CLIENTE 2</p>
-                    </div>
-                    <div class="testimonial__lines" aria-hidden="true">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </div>
-                </article>
-                <article class="testimonial" aria-label="Testimonio de cliente 3">
-                    <div class="testimonial__person">
-                        <span class="testimonial__avatar" aria-hidden="true">
-                            <svg class="icon icon--sm" viewBox="0 0 24 24" focusable="false">
-                                <circle cx="12" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6"></circle>
-                                <path d="M5.5 19.2c1.4-2.8 3.6-4.2 6.5-4.2s5.1 1.4 6.5 4.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
-                            </svg>
-                        </span>
-                        <p class="testimonial__name">CLIENTE 3</p>
-                    </div>
-                    <div class="testimonial__lines" aria-hidden="true">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </div>
-                </article>
-            </div>
-            </div>
-
-            <figure class="hero__media">
-                <img
-                    src="img/Hero.png"
-                    alt="Ambiente relajante del SPA"
-                    class="hero__image">
-            </figure>
-        </section>
-
-        <!-- SERVICIOS -->
-        <section class="section" id="servicios" aria-labelledby="servicios-title">
-            <h2 class="section__title" id="servicios-title">
-                NUESTROS SERVICIOS
-            </h2>
-
-            <p class="services__intro">
-                Ofrecemos tratamientos diseñados para favorecer la relajación,
-                el cuidado personal y el bienestar en un ambiente tranquilo
-                y acogedor.
-            </p>
-
-            <div class="services__grid">
-
-                <article class="service-card">
-                    <img src="img/Masaje.png" alt="Masaje relajante">
-                    <div class="service-card__content">
-                        <h3 class="service-card__title">MASAJES RELAJANTES</h3>
-                        <p class="service-card__text">
-                            Disfruta de un momento de tranquilidad y ayuda a liberar
-                            las tensiones del día.
-                        </p>
-                    </div>
-                </article>
-
-                <article class="service-card">
-                    <img src="img/Facial.png" alt="Tratamiento facial">
-                    <div class="service-card__content">
-                        <h3 class="service-card__title">TRATAMIENTOS FACIALES</h3>
-                        <p class="service-card__text">
-                            Cuida tu piel mediante tratamientos enfocados en
-                            limpieza e hidratación.
-                        </p>
-                    </div>
-                </article>
-
-                <article class="service-card">
-                    <img src="img/Corporal.png" alt="Tratamiento corporal">
-                    <div class="service-card__content">
-                        <h3 class="service-card__title">TRATAMIENTOS CORPORALES</h3>
-                        <p class="service-card__text">
-                            Dedica tiempo al cuidado de tu cuerpo con experiencias
-                            de bienestar personal.
-                        </p>
-                    </div>
-                </article>
-
-                <article class="service-card">
-                    <img src="img/Aromaterapia.png" alt="Aromaterapia con aceites esenciales">
-                    <div class="service-card__content">
-                        <h3 class="service-card__title">AROMATERAPIA</h3>
-                        <p class="service-card__text">
-                            Complementa tu descanso con aromas agradables
-                            y una experiencia relajante.
-                        </p>
-                    </div>
-                </article>
-
-            </div>
-        </section>
-
-        <!-- BENEFICIOS -->
-        <section class="section" id="beneficios" aria-labelledby="beneficios-title">
-            <h2 class="section__title" id="beneficios-title">
-                BENEFICIOS DE SPA ZAMA
-            </h2>
-
-            <div class="benefits__grid">
-
-                <article class="benefit">
-                    <span class="benefit__dot" aria-hidden="true"></span>
-                    <h3 class="benefit__title">RELAJACIÓN Y DESCANSO</h3>
-                </article>
-
-                <article class="benefit">
-                    <span class="benefit__dot" aria-hidden="true"></span>
-                    <h3 class="benefit__title">CUIDADO PERSONAL</h3>
-                </article>
-
-                <article class="benefit">
-                    <span class="benefit__dot" aria-hidden="true"></span>
-                    <h3 class="benefit__title">BIENESTAR INTEGRAL</h3>
-                </article>
-
-                <article class="benefit">
-                    <span class="benefit__dot" aria-hidden="true"></span>
-                    <h3 class="benefit__title">ESPACIO TRANQUILO</h3>
-                </article>
-
-            </div>
-        </section>
-
-       <!-- NOSOTROS -->
-        <section class="section" id="nosotros" aria-labelledby="nosotros-title">
-            <h2 class="section__title" id="nosotros-title">NOSOTROS</h2>
-
-            <div class="about__layout">
-                <figure class="about__media">
-                    <img src="img/piscina.png"
-                         alt="Sala de masajes con cortinas blancas, luces cálidas y camilla"
-                         class="about__image">
-                </figure>
-
-                <div class="about__content">
-                    <div class="about__item">
-                        <h3>Conoce ZAMA Spa</h3>
-                        <p>
-                            En ZAMA Spa buscamos ofrecer un espacio de relajación,
-                            bienestar y cuidado personal, donde cada persona pueda
-                            disfrutar de un momento para consentirse y desconectarse
-                            de la rutina.
-                        </p>
-                    </div>
-
-                    <div class="about__item">
-                        <h3>Nuestra misión</h3>
-                        <p>
-                            Brindar experiencias de bienestar y cuidado personal
-                            mediante servicios enfocados en la relajación, la atención
-                            y la satisfacción de nuestros clientes.
-                        </p>
-                    </div>
-
-                    <div class="about__item">
-                        <h3>Nuestra visión</h3>
-                        <p>
-                            Ser un spa reconocido por la calidad de sus servicios,
-                            la atención a sus clientes y por crear experiencias
-                            que contribuyan al bienestar de cada persona.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- TESTIMONIOS -->
-        <section class="section" id="testimonios" aria-labelledby="testimonios-title">
-            <h2 class="section__title" id="testimonios-title">TESTIMONIOS</h2>
-
-            <p class="testimonials__description">
-                En ZAMA Spa nos importa tu bienestar. Queremos que cada visita
-                sea una experiencia agradable y especial.
-            </p>
-
-            <div class="testimonials__grid">
-
-                <article class="testimonial">
-                    <div class="testimonial__person">
-                        <span class="testimonial__avatar" aria-hidden="true">
-                            <svg class="icon icon--sm" viewBox="0 0 24 24">
-                                <circle cx="12" cy="8" r="3.2" fill="none"
-                                        stroke="currentColor" stroke-width="1.6"></circle>
-                                <path d="M5.5 19.2c1.4-2.8 3.6-4.2 6.5-4.2s5.1 1.4 6.5 4.2"
-                                      fill="none" stroke="currentColor"
-                                      stroke-width="1.6" stroke-linecap="round"></path>
-                            </svg>
-                        </span>
-                        <p class="testimonial__name">CLIENTE 1</p>
-                    </div>
-
-                    <p class="testimonial__text">
-                        "Una experiencia muy agradable. Es un espacio ideal para
-                        relajarse y dedicar tiempo al cuidado personal."
-                    </p>
-
-                    <div class="testimonial__stars" aria-label="Cinco estrellas">
-                        ★★★★★
-                    </div>
-                </article>
-
-                <article class="testimonial">
-                    <div class="testimonial__person">
-                        <span class="testimonial__avatar" aria-hidden="true">
-                            <svg class="icon icon--sm" viewBox="0 0 24 24">
-                                <circle cx="12" cy="8" r="3.2" fill="none"
-                                        stroke="currentColor" stroke-width="1.6"></circle>
-                                <path d="M5.5 19.2c1.4-2.8 3.6-4.2 6.5-4.2s5.1 1.4 6.5 4.2"
-                                      fill="none" stroke="currentColor"
-                                      stroke-width="1.6" stroke-linecap="round"></path>
-                            </svg>
-                        </span>
-                        <p class="testimonial__name">CLIENTE 2</p>
-                    </div>
-
-                    <p class="testimonial__text">
-                        "Me gustó mucho la atención y el ambiente del lugar.
-                        Sin duda es una buena opción para consentirse."
-                    </p>
-
-                    <div class="testimonial__stars" aria-label="Cinco estrellas">
-                        ★★★★★
-                    </div>
-                </article>
-
-                <article class="testimonial">
-                    <div class="testimonial__person">
-                        <span class="testimonial__avatar" aria-hidden="true">
-                            <svg class="icon icon--sm" viewBox="0 0 24 24">
-                                <circle cx="12" cy="8" r="3.2" fill="none"
-                                        stroke="currentColor" stroke-width="1.6"></circle>
-                                <path d="M5.5 19.2c1.4-2.8 3.6-4.2 6.5-4.2s5.1 1.4 6.5 4.2"
-                                      fill="none" stroke="currentColor"
-                                      stroke-width="1.6" stroke-linecap="round"></path>
-                            </svg>
-                        </span>
-                        <p class="testimonial__name">CLIENTE 3</p>
-                    </div>
-
-                    <p class="testimonial__text">
-                        "Un momento para desconectarme de la rutina y disfrutar
-                        de una experiencia de relajación."
-                    </p>
-
-                    <div class="testimonial__stars" aria-label="Cinco estrellas">
-                        ★★★★★
-                    </div>
-                </article>
-
-            </div>
-            <p class="testimonials__note">
-                *Testimonios ilustrativos, utilizados como propuesta de contenido.
-            </p>
-        </section>
-
-        <!-- PROMOCIONES -->
-        <section class="promotion" id="promociones" aria-labelledby="promociones-title">
-            <div class="promotion__content">
-                <p class="promotion__eyebrow">TU MOMENTO DE BIENESTAR</p>
-
-                <h2 class="promotion__title" id="promociones-title">
-                    CONSIÉNTETE EN ZAMA
-                </h2>
-
-                <h3>Regálate un momento para ti</h3>
-
-                <p>
-                    Haz una pausa en tu rutina y dedica tiempo a tu bienestar.
-                    Descubre nuestros servicios y encuentra una experiencia
-                    de cuidado personal pensada para ti.
-                </p>
-
-                <a class="btn"
-                   href="https://www.instagram.com/zama_spa.puebla/"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    CONOCE NUESTROS SERVICIOS
-                </a>
-            </div>
-        </section>
-
-        <!-- LLAMADA A LA ACCIÓN -->
-        <section class="cta" aria-labelledby="cta-title">
-            <h2 class="cta__title" id="cta-title">
-                TU BIENESTAR MERECE UN MOMENTO ESPECIAL
-            </h2>
-
-            <p class="cta__quote">
-                "Agenda tu experiencia de bienestar hoy"
-            </p>
-
-            <a class="btn btn--light" href="#contacto">RESERVAR CITA</a>
-        </section>
-
-        <!-- CONTACTO -->
-        <!-- Datos, mapa de ubicación y redes sociales -->
-        <!-- ===================================================== -->
-        <section id="contacto" aria-labelledby="contacto-title">
-            <h2 class="section__title" id="contacto-title">CONTACTO</h2>
-            <div class="contact__layout">
-                <address class="contact__info">
-                    <p class="contact__item">
-                        <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                            <path d="M8 4.5h2.2l1.2 3-1.6 1a11 11 0 0 0 5.2 5.2l1-1.6 3 1.2V18a1.5 1.5 0 0 1-1.6 1.5A14.5 14.5 0 0 1 4.5 6.1 1.5 1.5 0 0 1 6 4.5z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
-                        </svg>
-                        Teléfono
-                    </p>
-                    <p class="contact__item">
-                        <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                            <path d="M12 21s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10z" fill="none" stroke="currentColor" stroke-width="1.5"></path>
-                            <circle cx="12" cy="11" r="1.8" fill="none" stroke="currentColor" stroke-width="1.5"></circle>
-                        </svg>
-                        Dirección
-                    </p>
-                    <p class="contact__item">
-                        <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                            <circle cx="12" cy="12" r="7.5" fill="none" stroke="currentColor" stroke-width="1.5"></circle>
-                            <path d="M12 8.5V12l2.5 1.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
-                        </svg>
-                        Horarios
-                    </p>
-                    <p class="contact__item">
-                        <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                            <rect x="3.5" y="6" width="17" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"></rect>
-                            <path d="M4 7.5l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
-                        </svg>
-                        Correo electrónico
-                    </p>
-                </address>
-
-                <span class="contact__divider" aria-hidden="true"></span>
-
-                <!-- Placeholder visual del mapa -->
-                <figure class="contact__map">
-                    <svg class="icon icon--lg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                        <path d="M12 21s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10z" fill="none" stroke="currentColor" stroke-width="1.5"></path>
-                        <circle cx="12" cy="11" r="1.8" fill="none" stroke="currentColor" stroke-width="1.5"></circle>
-                    </svg>
-                    <figcaption>MAPA / UBICACIÓN</figcaption>
-                </figure>
-
-                <div class="contact__social">
-                    <p class="contact__social-label">Redes sociales</p>
-                    <ul class="contact__social-list">
-                        <li>
-                            <a href="#" aria-label="Facebook">
-                                <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                    <path d="M14 9h2.5V6H14c-2.2 0-3.5 1.4-3.5 3.6V12H8v3h2.5v6H14v-6h2.2l.5-3H14V9.8c0-.5.2-.8.8-.8z" fill="currentColor"></path>
-                                </svg>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#" aria-label="Instagram">
-                                <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                    <rect x="4" y="4" width="16" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="1.6"></rect>
-                                    <circle cx="12" cy="12" r="3.4" fill="none" stroke="currentColor" stroke-width="1.6"></circle>
-        <section class="section" id="contacto" aria-labelledby="contacto-title">
-            <h2 class="section__title" id="contacto-title">CONTACTO</h2>
-
-            <div class="contact__layout">
-
-                <address class="contact__info">
-
-                    <div class="contact__item">
-                        <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M8 4.5h2.2l1.2 3-1.6 1a11 11 0 0 0 5.2 5.2l1-1.6 3 1.2V18a1.5 1.5 0 0 1-1.6 1.5A14.5 14.5 0 0 1 4.5 6.1 1.5 1.5 0 0 1 6 4.5z"
-                                  fill="none" stroke="currentColor" stroke-width="1.5"
-                                  stroke-linejoin="round"></path>
-                        </svg>
-                        <div>
-                            <strong>Teléfono</strong>
-                            <p>Solicita información a través de nuestro Instagram.</p>
-                        </div>
-                    </div>
-
-                    <div class="contact__item">
-                        <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M12 21s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10z"
-                                  fill="none" stroke="currentColor" stroke-width="1.5"></path>
-                            <circle cx="12" cy="11" r="1.8" fill="none"
-                                    stroke="currentColor" stroke-width="1.5"></circle>
-                        </svg>
-                        <div>
-                            <strong>Dirección</strong>
-                            <p>Puebla, Puebla, México.</p>
-                            <p>Consulta nuestra ubicación exacta por Instagram.</p>
-                        </div>
-                    </div>
-
-                    <div class="contact__item">
-                        <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
-                            <circle cx="12" cy="12" r="7.5" fill="none"
-                                    stroke="currentColor" stroke-width="1.5"></circle>
-                            <path d="M12 8.5V12l2.5 1.8" fill="none"
-                                  stroke="currentColor" stroke-width="1.5"
-                                  stroke-linecap="round"></path>
-                        </svg>
-                        <div>
-                            <strong>Horarios de atención</strong>
-                            <p>Consulta la disponibilidad y los horarios mediante nuestras redes sociales.</p>
-                        </div>
-                    </div>
-
-                    <div class="contact__item">
-                        <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
-                            <rect x="3.5" y="6" width="17" height="12" rx="1.5"
-                                  fill="none" stroke="currentColor" stroke-width="1.5"></rect>
-                            <path d="M4 7.5l8 6 8-6" fill="none"
-                                  stroke="currentColor" stroke-width="1.5"
-                                  stroke-linejoin="round"></path>
-                        </svg>
-                        <div>
-                            <strong>Correo electrónico</strong>
-                            <p>Contáctanos a través de nuestro Instagram.</p>
-                        </div>
-                    </div>
-
-                </address>
-
-                <figure class="contact__map">
-                    <svg class="icon icon--lg" viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M12 21s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10z"
-                              fill="none" stroke="currentColor" stroke-width="1.5"></path>
-                        <circle cx="12" cy="11" r="1.8" fill="none"
-                                stroke="currentColor" stroke-width="1.5"></circle>
-                    </svg>
-                    <figcaption>UBICACIÓN DE ZAMA SPA</figcaption>
-                    <p>Puebla, Puebla, México.</p>
-                    <span class="contact__map-note">
-                        Consulta nuestra ubicación exacta por Instagram.
-                    </span>
-                </figure>
-
-                <div class="contact__social">
-                    <p class="contact__social-label">
-                        Síguenos en nuestras redes sociales
-                    </p>
-
-                    <ul class="contact__social-list">
-                        <li>
-                            <a href="#" aria-label="Facebook de ZAMA Spa">
-                                <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
-                                    <path d="M14 9h2.5V6H14c-2.2 0-3.5 1.4-3.5 3.6V12H8v3h2.5v6H14v-6h2.2l.5-3H14V9.8c0-.5.2-.8.8-.8z"
-                                          fill="currentColor"></path>
-                                </svg>
-                            </a>
-                        </li>
-
-                        <li>
-                            <a href="https://www.instagram.com/zama_spa.puebla/"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               aria-label="Instagram de ZAMA Spa">
-                                <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
-                                    <rect x="4" y="4" width="16" height="16" rx="4"
-                                          fill="none" stroke="currentColor" stroke-width="1.6"></rect>
-                                    <circle cx="12" cy="12" r="3.4" fill="none"
-                                            stroke="currentColor" stroke-width="1.6"></circle>
-                                    <circle cx="16.6" cy="7.4" r="0.9" fill="currentColor"></circle>
-                                </svg>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#" aria-label="WhatsApp">
-                                <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                    <path d="M12 4.5a7.2 7.2 0 0 0-6.2 10.8L5 19.5l4.3-.9A7.2 7.2 0 1 0 12 4.5z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
-                                    <path d="M9.2 10.2c.2 1.6 1.8 3.1 3.4 3.5.4.1.8 0 1-.3l.4-.7c.1-.2 0-.4-.2-.5l-1-.4c-.2-.1-.4 0-.5.2l-.2.4c-.8-.3-1.5-1-1.8-1.8l.4-.2c.2-.1.3-.3.2-.5l-.4-1c-.1-.2-.3-.3-.5-.2l-.7.4c-.3.2-.4.6-.1 1.1z" fill="currentColor"></path>
-
-                        <li>
-                            <a href="#" aria-label="WhatsApp de ZAMA Spa">
-                                <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
-                                    <path d="M12 4.5a7.2 7.2 0 0 0-6.2 10.8L5 19.5l4.3-.9A7.2 7.2 0 1 0 12 4.5z"
-                                          fill="none" stroke="currentColor" stroke-width="1.5"
-                                          stroke-linejoin="round"></path>
-                                    <path d="M9.2 10.2c.2 1.6 1.8 3.1 3.4 3.5.4.1.8 0 1-.3l.4-.7c.1-.2 0-.4-.2-.5l-1-.4c-.2-.1-.4 0-.5.2l-.2.4c-.8-.3-1.5-1-1.8-1.8l.4-.2c.2-.1.3-.3.2-.5l-.4-1c-.1-.2-.3-.3-.5-.2l-.7.4c-.3.2-.4.6-.1 1.1z"
-                                          fill="currentColor"></path>
-                                </svg>
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- ===================================================== -->
-    <!-- FOOTER -->
-    <footer class="footer">
-        <a class="footer__brand" href="#inicio">ZAMA SPA</a>
-
-        <p class="footer__copy">
-            © 2025 ZAMA Spa. Todos los derechos reservados.
-        </p>
-
-        <nav class="footer__links" aria-label="Enlaces legales">
-            <a href="#">Términos y condiciones</a>
-            <span aria-hidden="true">|</span>
-            <a href="#">Aviso de privacidad</a>
-        </nav>
-    </footer>
-
+<section class="section band" id="beneficios" aria-labelledby="beneficios-title">
+  <div class="container center">
+    <span class="eyebrow">Por qué elegirnos</span>
+    <h2 class="title" id="beneficios-title">Beneficios de <span class="text-gradient">ZAMÁ</span></h2>
+    <div class="benefits">
+      <article class="benefit reveal"><b class="text-gradient">01</b><h3>RELAJACIÓN Y DESCANSO</h3></article>
+      <article class="benefit reveal"><b class="text-gradient">02</b><h3>CUIDADO PERSONAL</h3></article>
+      <article class="benefit reveal"><b class="text-gradient">03</b><h3>BIENESTAR INTEGRAL</h3></article>
+      <article class="benefit reveal"><b class="text-gradient">04</b><h3>ESPACIO TRANQUILO</h3></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="nosotros" aria-labelledby="nosotros-title">
+  <div class="container about">
+    <div class="collage reveal">
+      <img class="tall" src="img/hero.jpg" alt="Sala de masajes con cortinas blancas, luces cálidas y camilla" loading="lazy">
+      <img class="wide" src="img/piscina.png" alt="Alberca techada con zona de descanso" loading="lazy">
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Nosotros</span>
+      <h2 class="title text-gradient" id="nosotros-title">Conoce ZAMÁ</h2>
+      <div class="divider"></div>
+      <div class="about__item"><h3>Quiénes somos</h3><p>Un espacio de relajación, bienestar y cuidado personal, donde cada persona puede consentirse y desconectarse de la rutina.</p></div>
+      <div class="about__item"><h3>Nuestra misión</h3><p>Brindar experiencias de bienestar mediante servicios enfocados en la relajación, la atención y la satisfacción de nuestros clientes.</p></div>
+      <div class="about__item"><h3>Nuestra visión</h3><p>Ser un spa reconocido por la calidad de sus servicios, la atención a sus clientes y las experiencias que contribuyen al bienestar de cada persona.</p></div>
+      <ul class="values"><li>Calidez</li><li>Respeto</li><li>Calidad</li><li>Bienestar</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="section band" id="testimonios" aria-labelledby="testimonios-title">
+  <div class="container center">
+    <span class="eyebrow">Opiniones</span>
+    <h2 class="title text-gradient" id="testimonios-title">Testimonios</h2>
+    <div class="divider"></div>
+    <p class="intro">Nos importa tu bienestar. Queremos que cada visita sea una experiencia agradable y especial.</p>
+    <div class="testimonials" style="text-align:left">
+      <article class="testi reveal"><div class="stars" aria-label="Cinco estrellas">★★★★★</div><p>Una experiencia muy agradable. Es un espacio ideal para relajarse y dedicar tiempo al cuidado personal.</p><footer>CLIENTE 1</footer></article>
+      <article class="testi reveal"><div class="stars" aria-label="Cinco estrellas">★★★★★</div><p>Me gustó mucho la atención y el ambiente del lugar. Sin duda es una buena opción para consentirse.</p><footer>CLIENTE 2</footer></article>
+      <article class="testi reveal"><div class="stars" aria-label="Cinco estrellas">★★★★★</div><p>Un momento para desconectarme de la rutina y disfrutar de una experiencia de relajación.</p><footer>CLIENTE 3</footer></article>
+    </div>
+    <p class="note">*Testimonios ilustrativos, utilizados como propuesta de contenido.</p>
+  </div>
+</section>
+
+<section class="cta" aria-labelledby="cta-title">
+  <div class="container reveal">
+    <h2 class="title" id="cta-title">Tu bienestar merece <span class="text-gradient">un momento especial</span></h2>
+    <p>Agenda tu experiencia de bienestar hoy</p>
+    <a class="btn btn--fill" href="https://www.instagram.com/zama_spa.puebla/" target="_blank" rel="noopener noreferrer">Reservar cita</a>
+  </div>
+</section>
+
+<section class="section" id="contacto" aria-labelledby="contacto-title">
+  <div class="container center">
+    <span class="eyebrow">Hablemos</span>
+    <h2 class="title text-gradient" id="contacto-title">Contacto</h2>
+    <div class="divider"></div>
+    <div class="contact" style="text-align:left">
+      <address class="info" style="font-style:normal">
+        <div class="reveal"><svg viewBox="0 0 24 24"><path d="M8 4.5h2.2l1.2 3-1.6 1a11 11 0 0 0 5.2 5.2l1-1.6 3 1.2V18a1.5 1.5 0 0 1-1.6 1.5A14.5 14.5 0 0 1 4.5 6.1 1.5 1.5 0 0 1 6 4.5z"/></svg><strong>Teléfono</strong><p>Solicita información a través de nuestro Instagram.</p></div>
+        <div class="reveal"><svg viewBox="0 0 24 24"><path d="M12 21s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10z"/><circle cx="12" cy="11" r="1.8"/></svg><strong>Dirección</strong><p>Puebla, Puebla, México. Ubicación exacta por Instagram.</p></div>
+        <div class="reveal"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5"/><path d="M12 8.5V12l2.5 1.8"/></svg><strong>Horarios</strong><p>Consulta disponibilidad y horarios en nuestras redes.</p></div>
+        <div class="reveal"><svg viewBox="0 0 24 24"><rect x="3.5" y="6" width="17" height="12" rx="1.5"/><path d="M4 7.5l8 6 8-6"/></svg><strong>Correo</strong><p>Escríbenos por mensaje directo en Instagram.</p></div>
+      </address>
+      <div class="map reveal">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.4"><path d="M12 21s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10z"/><circle cx="12" cy="11" r="1.8"/></svg>
+        <h3 style="font-family:var(--serif)">ZAMÁ Massage & Spa</h3>
+        <p style="color:var(--gris-calido)">Puebla, Puebla, México</p>
+        <a class="btn btn--outline" href="https://www.google.com/maps/search/?api=1&query=ZAMA+Spa+Puebla" target="_blank" rel="noopener noreferrer">Ver en el mapa</a>
+        <div class="social">
+          <a href="#" aria-label="Facebook de ZAMÁ"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M14 9h2.5V6H14c-2.2 0-3.5 1.4-3.5 3.6V12H8v3h2.5v6H14v-6h2.2l.5-3H14V9.8c0-.5.2-.8.8-.8z"/></svg></a>
+          <a href="https://www.instagram.com/zama_spa.puebla/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de ZAMÁ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="12" cy="12" r="3.4"/><circle cx="16.6" cy="7.4" r=".9" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="WhatsApp de ZAMÁ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 4.5a7.2 7.2 0 0 0-6.2 10.8L5 19.5l4.3-.9A7.2 7.2 0 1 0 12 4.5z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <img src="img/logo.jpg" alt="ZAMÁ Massage & Spa" width="64" height="64">
+  <p>© 2026 ZAMÁ Massage & Spa. Todos los derechos reservados.</p>
+  <nav aria-label="Enlaces legales"><a href="#">Términos y condiciones</a> &nbsp;|&nbsp; <a href="#">Aviso de privacidad</a></nav>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>
